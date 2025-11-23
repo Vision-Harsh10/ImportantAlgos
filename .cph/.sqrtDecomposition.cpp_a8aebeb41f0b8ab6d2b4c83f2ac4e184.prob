@@ -1,0 +1,1 @@
+{"name":"Local: sqrtDecomposition","url":"/Users/harshvardhan/Documents/Sems/cpp/sqrtDecomposition.cpp","tests":[{"id":1754462084967,"input":"9\n1 5 -2 6 8 -7 2 1 11\n2\n1 6\n2 7\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/harshvardhan/Documents/Sems/cpp/sqrtDecomposition.cpp","group":"local","local":true}

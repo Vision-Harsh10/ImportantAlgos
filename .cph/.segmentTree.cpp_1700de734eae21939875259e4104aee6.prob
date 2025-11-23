@@ -1,0 +1,1 @@
+{"name":"Local: segmentTree","url":"/Users/harshvardhan/Documents/Sems/cpp/segmentTree.cpp","tests":[{"id":1754541798333,"input":"8\n3 4 2 5 3 6 3 4\n2\n2 5 2\n3 7 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/harshvardhan/Documents/Sems/cpp/segmentTree.cpp","group":"local","local":true}

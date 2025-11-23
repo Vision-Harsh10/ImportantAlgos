@@ -1,0 +1,1 @@
+{"name":"Local: Djikstra1","url":"/Users/harshvardhan/Documents/Sems/cpp/Djikstra1.cpp","tests":[{"id":1757574033995,"input":"9 10\n[[0,1],[0,3],[3,4],[4 ,5],[5, 6],[1,2],[2,6],[6,7],[7,8],[6,8]]","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/harshvardhan/Documents/Sems/cpp/Djikstra1.cpp","group":"local","local":true}
